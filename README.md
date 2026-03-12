@@ -1,7 +1,7 @@
 Hi there 👋
 
 I'm **Ishrar**, a Computer Science student at **Adelaide University** 🇦🇺  
-International student from **Bangladesh** 🇧🇩  
+International student from Bangladesh
 
 ## 💻 About Me
 - Interested in designing
